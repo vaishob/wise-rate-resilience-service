@@ -1,1 +1,1 @@
-# wise-rate-resilience-service
+# rate-resilience-service
